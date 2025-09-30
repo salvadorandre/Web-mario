@@ -1,0 +1,478 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(270deg, red, rgb(52, 52, 197));
+}
+
+.encabezado {
+  display: flex;
+  flex-direction: column;
+}
+
+.encabezado .logo {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem;
+  padding: 1rem;
+  color: white;
+  font-family: "Bungee", cursive;
+}
+
+.encabezado .logo h1 {
+  text-shadow: 0 0 5px black;
+}
+
+.encabezado .logo img {
+  width: 150px;
+}
+
+.encabezado .navegacion {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  background: linear-gradient(100deg, black, gray);
+  height: 150px;
+  place-content: center;
+}
+.encabezado .navegacion a {
+  width: 250px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  margin-left: 18%;
+  font-size: 18px;
+  font-family: "Bungee", cursive;
+}
+.encabezado .navegacion .active {
+  background: rgb(220, 31, 31);
+  border-radius: 15px;
+  box-shadow: 0 0 25px red;
+  padding: 5px;
+}
+.encabezado .navegacion .link {
+  transition: 1s ease;
+  padding: 5px;
+}
+.encabezado .navegacion .link:hover {
+  background: rgb(220, 31, 31);
+  border-radius: 15px;
+  box-shadow: 0 0 25px red;
+}
+
+.contenedor_personajes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10em;
+}
+
+.personajes_cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.personajes_cont img {
+  height: 600px;
+}
+
+.personajes_cont .img1 {
+  height: 600px;
+  position: absolute;
+  left: 25%;
+}
+
+.contenedor_personajes .contenedor_primero_personajes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.personajes_texto {
+  display: flex;
+  flex-direction: column;
+  font-family: "Bungee", cursive;
+  color: #fff;
+  justify-content: center;
+  z-index: 2;
+  position: relative;
+  top: -15%;
+}
+
+.personajes_texto h1 {
+  font-size: 25px;
+}
+
+.personajes_cont p {
+  font-size: 15px;
+  text-align: justify;
+}
+
+.caracteristicas_personajes {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10em;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10em;
+}
+
+.caracteristicas_personajes .mario {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1400px;
+  background: rgb(216, 32, 32);
+  border-radius: 15px;
+}
+
+.caracteristicas_personajes .mario .imagen img {
+  height: 500px;
+}
+
+.caracteristicas_personajes .mario .textos_mario {
+  font-family: "Bungee", cursive;
+  color: #fff;
+  padding: 20px;
+}
+
+.caracteristicas_personajes .mario .textos_mario h1 {
+  font-size: 30px;
+}
+
+.caracteristicas_personajes .mario .textos_mario p {
+  font-size: 12px;
+  line-height: 2.3;
+  width: 800px;
+}
+
+.caracteristicas_personajes .mario .audios {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2em;
+  font-family: "Bungee", cursive;
+}
+
+.caracteristicas_personajes .mario .audios span {
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.caracteristicas_personajes .Luigui {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1400px;
+  background: green;
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.Luigui img {
+  height: 500px;
+}
+
+.caracteristicas_personajes .Luigui .textos_luigui {
+  font-family: "Bungee", cursive;
+  color: #fff;
+  padding: 20px;
+}
+
+.caracteristicas_personajes .Luigui .textos_luigui h1 {
+  font-size: 30px;
+}
+
+.caracteristicas_personajes .Luigui .textos_luigui p {
+  font-size: 12px;
+  width: 800px;
+  line-height: 2.3;
+}
+
+.caracteristicas_personajes .Luigui .audios {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2em;
+  align-items: center;
+  font-family: "Bungee", cursive;
+}
+
+.caracteristicas_personajes .Luigui .audios span {
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.caracteristicas_personajes .Peach {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1400px;
+  background: rgb(255, 155, 172);
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.Peach img {
+  height: 500px;
+}
+
+.caracteristicas_personajes .Peach .textos_peach {
+  font-family: "Bungee", cursive;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.caracteristicas_personajes .Peach .textos_peach h1 {
+  font-size: 30px;
+}
+
+.caracteristicas_personajes .Peach .textos_peach p {
+  font-size: 12px;
+  width: 800px;
+  line-height: 2.3;
+}
+
+.caracteristicas_personajes .Peach .audios {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2em;
+  align-items: center;
+  font-family: "Bungee", cursive;
+}
+
+.caracteristicas_personajes .Peach .audios span {
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.caracteristicas_personajes .Toad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1400px;
+  background: rgb(35, 35, 193);
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.Toad img {
+  height: 500px;
+}
+
+.caracteristicas_personajes .Toad .textos_toad {
+  font-family: "Bungee", cursive;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.caracteristicas_personajes .Toad .textos_toad h1 {
+  font-size: 30px;
+}
+
+.caracteristicas_personajes .Toad .textos_toad p {
+  font-size: 12px;
+  width: 800px;
+  line-height: 2.3;
+}
+
+.caracteristicas_personajes .Toad .audios {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2em;
+  align-items: center;
+  font-family: "Bungee", cursive;
+}
+
+.caracteristicas_personajes .Toad .audios span {
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.caracteristicas_personajes .Bow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1400px;
+  background: rgb(219, 161, 51);
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.Bow img {
+  height: 500px;
+}
+
+.caracteristicas_personajes .Bow .textos_bow {
+  font-family: "Bungee", cursive;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.caracteristicas_personajes .Bow .textos_bow h1 {
+  font-size: 30px;
+}
+
+.caracteristicas_personajes .Bow .textos_bow p {
+  font-size: 12px;
+  width: 800px;
+  line-height: 2.3;
+}
+
+.caracteristicas_personajes .Bow .audios {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2em;
+  align-items: center;
+  font-family: "Bungee", cursive;
+}
+
+.caracteristicas_personajes .Bow .audios span {
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.caracteristicas_personajes .Yoshi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1400px;
+  background: rgb(145, 200, 63);
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.Yoshi img {
+  height: 500px;
+}
+
+.caracteristicas_personajes .Yoshi .textos_yoshi {
+  font-family: "Bungee", cursive;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.caracteristicas_personajes .Yoshi .textos_yoshi h1 {
+  font-size: 30px;
+}
+
+.caracteristicas_personajes .Yoshi .textos_yoshi p {
+  font-size: 12px;
+  width: 800px;
+  line-height: 2.3;
+}
+
+.caracteristicas_personajes .Yoshi .audios {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2em;
+  align-items: center;
+  font-family: "Bungee", cursive;
+}
+
+.caracteristicas_personajes .Yoshi .audios span {
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Pie de pagina */
+.pie_pagina {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.pie_pagina .titulo_pie {
+  font-family: "Bungee", cursive;
+  margin: 2rem;
+  font-size: 25px;
+  color: #fff;
+}
+
+.pie_pagina .redes-sociales {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.pie_pagina .redes-sociales .logotipos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  gap: 15px;
+  color: #fff;
+}
+
+.pie_pagina .redes-sociales .logotipos span {
+  padding: 15px;
+  border-radius: 35px;
+  margin: 5px;
+  transition: 1s;
+}
+
+.pie_pagina .redes-sociales .logotipos i {
+  transition: 1s ease;
+}
+
+.pie_pagina .redes-sociales .logotipos span i:hover {
+  cursor: pointer;
+  transform: rotate(360deg);
+}
+
+.pie_pagina .credenciales {
+  display: flex;
+}
+
+.pie_pagina .redes-sociales .credenciales img {
+  width: 200px;
+  height: 100px;
+}
+
+/* Fin del el estilo *//*# sourceMappingURL=style.css.map */

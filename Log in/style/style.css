@@ -1,0 +1,211 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: rgb(227, 224, 224);
+}
+
+.encabezado {
+  display: flex;
+  background: #fdfafa;
+}
+
+.encabezado .cuenta_nintendo {
+  background: red;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 1em;
+}
+
+.titulo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 17px;
+  font-family: "Lato", sans-serif;
+}
+
+.titulo h1 {
+  font-size: 30px;
+}
+
+.log-in {
+  display: flex;
+  justify-content: center;
+  margin-top: 5em;
+  flex-direction: column;
+  align-items: center;
+}
+
+.log-in h1 {
+  font-size: 25px;
+  font-family: "Lato", sans-serif;
+}
+
+form {
+  width: 500px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  margin-top: 15px;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+}
+
+.inputs input {
+  border-radius: 5px;
+  height: 40px;
+  margin: 5px;
+  border: 3px solid rgb(194, 193, 193);
+  padding: 20px;
+  outline: none;
+}
+
+.opciones {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.opciones a {
+  color: rgb(66, 66, 232);
+}
+
+.opciones input[type=submit] {
+  padding: 10px;
+  width: 150px;
+  border-radius: 15px;
+  border: none;
+  background: red;
+  color: #fff;
+  font-size: 15px;
+  transition: 0.5s ease;
+}
+
+.opciones input[type=submit]:hover {
+  opacity: 0.8;
+}
+
+.otras_opciones {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgb(215, 213, 213);
+  padding: 12px;
+  border-radius: 15px;
+  align-items: center;
+}
+
+.otras_opciones p {
+  font-family: "Lato", sans-serif;
+  font-size: 15px;
+}
+
+.boton_google {
+  margin: 10px;
+  background: #fff;
+  padding: 15px;
+  display: flex;
+  border-radius: 10px;
+  width: 100%;
+  gap: 10.5em;
+  font-family: "Lato", sans-serif;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+
+.boton_google:hover {
+  opacity: 0.8;
+}
+
+.boton_apple {
+  margin: 10px;
+  background: #000;
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  border-radius: 10px;
+  width: 100%;
+  gap: 7em;
+  font-family: "Lato", sans-serif;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+
+.boton_apple i {
+  font-size: 18px;
+}
+
+.boton_apple:hover {
+  opacity: 0.8;
+}
+
+.no_tienes_cuenta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.no_tienes_cuenta p {
+  font-size: 15px;
+  font-family: "Lato", sans-serif;
+}
+
+.no_tienes_cuenta input[type=submit] {
+  border-radius: 15px;
+  padding: 15px;
+  font-size: 15px;
+  font-family: "Lato", sans-serif;
+  margin-top: 15px;
+  border: solid 1px rgb(185, 185, 185);
+  background: #fff;
+  transition: 0.5s ease;
+}
+
+.no_tienes_cuenta input[type=submit]:hover {
+  background: rgb(215, 211, 211);
+}
+
+.pie_pagina {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10em;
+  background: rgb(192, 189, 189);
+  padding: 20px;
+}
+
+.pie_pagina .contenedor_pie_pagina {
+  display: flex;
+  align-items: center;
+  margin: 15px;
+}
+
+.pie_pagina .contenedor_pie_pagina p {
+  margin-left: 50px;
+  font-size: 12px;
+  font-family: "Lato", sans-serif;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.pie_pagina .contenedor_pie_pagina p::after {
+  content: ">";
+  font-size: 12px;
+  margin: 10px;
+}/*# sourceMappingURL=style.css.map */
